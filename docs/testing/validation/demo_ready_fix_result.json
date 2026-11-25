@@ -1,0 +1,23 @@
+{
+  "status": "READY_FOR_DEMO",
+  "catalog": "0/5",
+  "server_queues": {
+    "voice_messages": 0,
+    "openwa_out": 0,
+    "openwa_in": 0,
+    "wa_jobs": 0,
+    "wa_events": 0
+  },
+  "openwa_connected": true,
+  "fastapi_https": "PASS",
+  "credentials_wifi_session_preserved": true,
+  "automatic_test_send_enabled": true,
+  "inbox_queries_without_failure": 2,
+  "mode_latest_incoming_logic": "PASS focused native tests",
+  "auto_space_policy": "Old confirmed sent or fully heard only",
+  "monitor_command": "idf.py -p COM6 -b 115200 monitor",
+  "binary_bytes": 1277248,
+  "factory_free_bytes": 819904,
+  "COM6_closed": true,
+  "checked_local": "2026-11-24T17:09:56.297437-05:00"
+}

@@ -1,0 +1,8 @@
+node_modules/
+private/
+*.data.json
+*.data.json.*
+.env
+*.log
+*.png
+*.qr

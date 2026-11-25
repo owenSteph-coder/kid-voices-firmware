@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+set(IDF_TARGET "esp32s31" CACHE STRING "Reference board target")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+idf_build_set_property(MINIMAL_BUILD ON)
+project(kv_audio_reference VERSION 1.0.0)

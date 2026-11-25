@@ -1,0 +1,10 @@
+{
+  "name": "kid-voices-openwa-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.20.0",
+  "engines": { "node": ">=22.21.1" },
+  "scripts": { "start": "node node_modules/@open-wa/wa-automate/dist/cli.cjs --config wa.config.mjs --host 127.0.0.1 --port 8080" },
+  "dependencies": { "@open-wa/wa-automate": "5.12.1" }
+}

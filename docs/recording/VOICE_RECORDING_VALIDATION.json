@@ -1,0 +1,45 @@
+{
+  "firmware_id": "KID VOICES - VOICE RECORDING V1",
+  "project": "C:\\Kid_Voices\\firmware",
+  "idf_path": "C:\\Espressif\\esp-idf-s31",
+  "idf_version": "6.2.0",
+  "target": "esp32s31",
+  "build_result": "PASS",
+  "build_log": "build/log/idf_py_stdout_output_30952",
+  "app_bin": "build/kid_voices_voice_recording.bin",
+  "bin_bytes": 385616,
+  "bin_sha256": "29bebc0461f96417e1b6f17f1259562ab7fea269ade74e697e60c47bab3089fd",
+  "elf_sha256": "f36b83aec5524b08fb41e6f714d91d56ddbda22c143eac4a51928f52f06e8b23",
+  "esptool_image_info": "ESP32-S31, checksum and validation hash valid",
+  "native_tests": {
+    "result": "PASS",
+    "compiler_options": "-std=c11 -Wall -Wextra -Werror -pedantic",
+    "previous_pcm_suite": "PASS",
+    "voice_states_buffers_duration_and_packing": "PASS",
+    "physical_hardware_simulated": false
+  },
+  "memory_estimates": {
+    "mono_buffer_bytes": 160000,
+    "max_mono_samples": 80000,
+    "sample_rate_hz": 16000,
+    "nominal_tx_rx_dma_bytes": 7680,
+    "shared_staging_bytes": 640,
+    "existing_audio_task_stack_bytes": 6144,
+    "linker_diram_static_used_bytes": 67544,
+    "linker_diram_remaining_bytes_before_dynamic_allocation": 436200,
+    "runtime_allocation_physically_tested": false,
+    "psram_enabled_in_sdkconfig": false
+  },
+  "unchanged_hashes_compared_with_stable_backup": [
+    "sdkconfig", "dependencies.lock", "main/idf_component.yml",
+    "main/kv_buttons.c", "main/kv_buttons.h", "main/kv_audio_pcm.c",
+    "main/kv_audio_pcm.h", "main/assets/voice_sample.wav",
+    "managed_components/espressif__esp_codec_dev/device/es8389/es8389.c",
+    "managed_components/espressif__esp32_s31_korvo_1/src/bsp_audio.c"
+  ],
+  "stable_backup_verified": "PASS: 12699 files; backup not modified",
+  "stable_backup_manifest_sha256": "9fadacf462de4cc92c50ba67ceef3cac84806ab46b74f3ee007e752d2e430dcb",
+  "flash_executed": false,
+  "voice_recording_physically_validated": false,
+  "new_duplex_playback_physically_validated": false
+}

@@ -1,0 +1,7 @@
+{
+  "device": "kv-000000000000",
+  "contact": "YOUR_AUTHORIZED_PHONE_WITH_COUNTRY_CODE@c.us",
+  "authorized_test": true,
+  "enabled": false,
+  "enabled_at": 0
+}

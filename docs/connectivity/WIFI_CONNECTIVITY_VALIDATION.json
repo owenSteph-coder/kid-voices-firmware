@@ -1,0 +1,596 @@
+{
+  "firmware_id": "KID VOICES - WIFI CONNECTIVITY V1",
+  "project": "C:\\Kid_Voices\\firmware",
+  "target": "esp32s31",
+  "idf": "6.2.0",
+  "implementation": "MIGRATED_BOOT_VERIFIED_WIFI_HTTP_VERIFIED",
+  "compiler_and_linker": "PASS",
+  "idf_build": "PASS",
+  "binary": "C:\\Kid_Voices\\firmware\\build\\kid_voices_wifi_connectivity.bin",
+  "binary_bytes": 1246544,
+  "binary_sha256": "1cf6731057181f093e5f1562f9a121200c7b83f213d73f90c1cd1813e3b1ab8a",
+  "elf_sha256": "73023636c319988ca580f4470bcef700e0d7c8ba3c06153488892fd8404ecb79",
+  "factory_bytes": 2097152,
+  "overflow_bytes": 0,
+  "factory_free_bytes": 850608,
+  "fits_configured_factory": true,
+  "requires_controlled_partition_migration": false,
+  "safe_to_flash_with_old_device_table": false,
+  "partition_table_unchanged": false,
+  "configured_flash_bytes": 16777216,
+  "physical_flash_previously_confirmed_bytes": 16777216,
+  "factory_offset": 2097152,
+  "partitions": {
+    "nvs": [
+      1,
+      2,
+      36864,
+      24576,
+      0
+    ],
+    "phy_init": [
+      1,
+      1,
+      61440,
+      4096,
+      0
+    ],
+    "kv_messages": [
+      1,
+      131,
+      1114112,
+      983040,
+      0
+    ],
+    "factory": [
+      0,
+      0,
+      2097152,
+      2097152,
+      0
+    ]
+  },
+  "partition_table_md5_verified": true,
+  "backup": {
+    "path": "C:\\Kid_Voices\\backups\\message_storage_working_v1",
+    "verified_files": 13026,
+    "bytes": 518092973,
+    "manifest_sha256": "f933166f22a4f4cde3adb93f2ba4abc36fc7e0d1bf13d66e2c07981c93f6038e"
+  },
+  "diram_static_bytes": 134780,
+  "diram_linker_remaining_before_heap": 368964,
+  "baseline_diram_static_bytes": 75878,
+  "new_network_task_stack_bytes": 7168,
+  "existing_pcm_buffer_bytes": 160000,
+  "runtime_network_ram_measured": true,
+  "estimated_additional_dynamic_ram_bytes": [
+    81920,
+    184320
+  ],
+  "native_suites": "PASS_AUDIO_STORAGE_NETWORK_HTTP_NVS",
+  "server_tests": 22,
+  "server_tests_result": "PASS",
+  "server_loopback_tcp_restart": "PASS",
+  "physical_wifi_dhcp_audio_concurrency": "WIFI_HTTP_RECORDING_STORAGE_PLAYBACK_PASS",
+  "real_credentials_used": true,
+  "audio_uploaded": false,
+  "firmware_flash_executed": true,
+  "erase_executed": true,
+  "messages_deleted": false,
+  "source_protected_unchanged": [
+    "main/assets/README.md",
+    "main/assets/voice_sample.wav",
+    "main/kv_audio.c",
+    "main/kv_audio.h",
+    "main/kv_audio_pcm.c",
+    "main/kv_audio_pcm.h",
+    "main/kv_buttons.c",
+    "main/kv_buttons.h",
+    "main/kv_console.h",
+    "main/kv_fs.h",
+    "main/kv_fs_posix.c",
+    "main/kv_message_manager.c",
+    "main/kv_message_manager.h",
+    "main/kv_message_service.c",
+    "main/kv_message_service.h",
+    "main/kv_record_buffer.c",
+    "main/kv_record_buffer.h",
+    "main/kv_storage.c",
+    "main/kv_storage.h",
+    "main/kv_storage_commands.c",
+    "main/kv_storage_commands.h",
+    "main/kv_voice_process.c",
+    "main/kv_voice_process.h",
+    "main/kv_voice_state.c",
+    "main/kv_voice_state.h",
+    "main/kv_wav.c",
+    "main/kv_wav.h"
+  ],
+  "main_modified": [
+    "main/CMakeLists.txt",
+    "main/hello_world_main.c",
+    "main/idf_component.yml",
+    "main/kv_console.c"
+  ],
+  "main_added": [
+    "main/kv_device_config.c",
+    "main/kv_device_config.h",
+    "main/kv_http_client.c",
+    "main/kv_http_client.h",
+    "main/kv_net_policy.c",
+    "main/kv_net_policy.h",
+    "main/kv_net_protocol.c",
+    "main/kv_net_protocol.h",
+    "main/kv_network.c",
+    "main/kv_network.h",
+    "main/kv_network_console.c",
+    "main/kv_network_console.h",
+    "main/kv_wifi.c",
+    "main/kv_wifi.h"
+  ],
+  "sdkconfig_changed_existing_values": {
+    "CONFIG_ESPTOOLPY_FLASHSIZE_2MB": [
+      "y",
+      null
+    ],
+    "CONFIG_ESPTOOLPY_FLASHSIZE": [
+      "\"2MB\"",
+      "\"16MB\""
+    ],
+    "CONFIG_MMU_PAGE_SIZE_32KB": [
+      "y",
+      null
+    ],
+    "CONFIG_MMU_PAGE_MODE": [
+      "\"32KB\"",
+      "\"64KB\""
+    ],
+    "CONFIG_MMU_PAGE_SIZE": [
+      "0x8000",
+      "0x10000"
+    ]
+  },
+  "new_dependency": "espressif/cjson 1.7.19~2",
+  "old_dependency_versions_hashes_unchanged": true,
+  "other_modified": [
+    "CMakeLists.txt",
+    "sdkconfig",
+    "dependencies.lock",
+    "README.md",
+    "tests/run_native.ps1"
+  ],
+  "other_added": [
+    "WIFI_CONNECTIVITY.md",
+    "WIFI_CONNECTIVITY_VALIDATION.json",
+    "tests/network_test.c",
+    "tests/http_client_test.c",
+    "tests/device_config_test.c",
+    "tests/http_host/",
+    "tests/verify_wifi_build.py",
+    "../server/"
+  ],
+  "security_limits": [
+    "Unauthenticated physical serial console",
+    "Unencrypted NVS/RAM credentials",
+    "LAN HTTP token without TLS",
+    "No external/public deployment"
+  ],
+  "safe_to_flash_with_current_partitions": true,
+  "erase_kind": "ONLY_SECTORS_IN_WRITE_PLAN",
+  "full_flash_erase_executed": false,
+  "filesystem_format_executed": false,
+  "physical_flash_confirmed_bytes": 16777216,
+  "migration_backup": {
+    "status": "PASS",
+    "source_backup": "C:\\Kid_Voices\\backups\\wifi_connectivity_v1_before_migration_20261124_115105",
+    "source_manifest_sha256": "445239a194a9ca1b28fb0fa94500007810a6efd93f9a9d6d555d87f3896ab7c0",
+    "physical_bytes": 16777216,
+    "image_sha256": "83aa568a90a2d66ac884524dd059572a70d875069e6f379764b8c11bd42b39aa",
+    "comparative_sha256": "83aa568a90a2d66ac884524dd059572a70d875069e6f379764b8c11bd42b39aa",
+    "parts": {
+      "nvs": {
+        "offset": 36864,
+        "size": 24576,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\nvs_before.bin",
+        "sha256": "1df8949b2e345ab8c00cb81fb6b83686e20a4080f969e5cd8b8d520a07cdaba2"
+      },
+      "phy_init": {
+        "offset": 61440,
+        "size": 4096,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\phy_init_before.bin",
+        "sha256": "f47a8ec3e9aff2318d896942282ad4fe37d6391c82914f54a5da8a37de1300c6"
+      },
+      "littlefs": {
+        "offset": 1114112,
+        "size": 983040,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\littlefs_before.bin",
+        "sha256": "c02029ddc09811e6b4a61a5e539a5a5eb446136969f0f3a587eae42dc57606e7"
+      },
+      "bootloader": {
+        "offset": 8192,
+        "size": 24576,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\bootloader_before.bin",
+        "sha256": "f228312dba84a2401f58e6e09fd2e5ffef90a0f6ee4650a81117d5f678d76497"
+      },
+      "partition_table": {
+        "offset": 32768,
+        "size": 4096,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\partition_table_before.bin",
+        "sha256": "5456cec660fd6a819e3b1a05a1e5068ac0081a05e39ab961066f07d1b958a157"
+      },
+      "old_factory": {
+        "offset": 65536,
+        "size": 1048576,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\old_factory_before.bin",
+        "sha256": "76e4462ad33490d9244accf80336231578e696200c2c20e8b4e6697e45f2c610"
+      }
+    },
+    "table": [
+      {
+        "label": "nvs",
+        "type": 1,
+        "subtype": 2,
+        "offset": 36864,
+        "size": 24576,
+        "flags": 0
+      },
+      {
+        "label": "phy_init",
+        "type": 1,
+        "subtype": 1,
+        "offset": 61440,
+        "size": 4096,
+        "flags": 0
+      },
+      {
+        "label": "factory",
+        "type": 0,
+        "subtype": 0,
+        "offset": 65536,
+        "size": 1048576,
+        "flags": 0
+      },
+      {
+        "label": "kv_messages",
+        "type": 1,
+        "subtype": 131,
+        "offset": 1114112,
+        "size": 983040,
+        "flags": 0
+      }
+    ],
+    "new_factory_all_ff": true,
+    "new_factory_offset": 2097152,
+    "new_factory_size": 2097152
+  },
+  "migration_flash": {
+    "status": "PASS",
+    "littlefs_sha256": "c02029ddc09811e6b4a61a5e539a5a5eb446136969f0f3a587eae42dc57606e7",
+    "littlefs_bytewise_identical": true,
+    "all_other_data_verified": true,
+    "expected_flash_sha256": "08d912ea29b17e4d76129b895b88fb8f35af5b860eaca5b88dd231347e2da7a8",
+    "old_factory_preserved": true,
+    "nvs_phy_preserved": true,
+    "exact_writes": [
+      {
+        "name": "app",
+        "address": 2097152,
+        "bytes": 1246544,
+        "erase_start": 2097152,
+        "erase_end_exclusive": 3346432,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\new_app.bin",
+        "sha256": "1cf6731057181f093e5f1562f9a121200c7b83f213d73f90c1cd1813e3b1ab8a",
+        "image_validation": {
+          "chip": "esp32s31",
+          "flash_size": "16MB",
+          "checksum_valid": true,
+          "appended_sha256_valid": true
+        }
+      },
+      {
+        "name": "bootloader",
+        "address": 8192,
+        "bytes": 21536,
+        "erase_start": 8192,
+        "erase_end_exclusive": 32768,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\new_bootloader.bin",
+        "sha256": "ad664b14bfef4c24bd16172b5932acc25ed2e964d91c6139d2c59a6029bec4f8",
+        "image_validation": {
+          "chip": "esp32s31",
+          "flash_size": "16MB",
+          "checksum_valid": true,
+          "appended_sha256_valid": true
+        }
+      },
+      {
+        "name": "table",
+        "address": 32768,
+        "bytes": 3072,
+        "erase_start": 32768,
+        "erase_end_exclusive": 36864,
+        "file": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133\\new_table.bin",
+        "sha256": "a216f6e60e5b9569bc1c8ac1b1b45ef8939e2a1291708b7c2ddf69de49220f5e",
+        "image_validation": {
+          "partition_md5_valid": true
+        }
+      }
+    ],
+    "full_erase_executed": false
+  },
+  "source_wifi_backup": {
+    "status": "PASS",
+    "files": 17166,
+    "bytes": 676848526,
+    "manifest_sha256": "445239a194a9ca1b28fb0fa94500007810a6efd93f9a9d6d555d87f3896ab7c0",
+    "verified_utc": "2026-11-24T18:19:33.541844+00:00",
+    "method": "Independent Python SHA256 of every file and inventory"
+  },
+  "migration_evidence": "C:\\Kid_Voices\\backups\\wifi_flash_migration_20261124_124133",
+  "board_boot_validation": {
+    "status": "PASS",
+    "folder": "C:\\Kid_Voices\\validation_logs\\wifi_board_20261124_133036",
+    "flash": false,
+    "filesystem_format": false,
+    "boot": "ESP-ROM:esp32s31-20251218\r\nBuild:Dec 18 2025\r\nrst:0x1 (POWERON),boot:0x79 (SPI_FAST_FLASH_BOOT)\r\nSPI mode:DIO, clock div:1\r\nload:0x2f0740c0,len:0x15f8\r\nload:0x2f06a2b0,len:0xc9c\r\nload:0x2f06cfb0,len:0x312c\r\nentry 0x2f06a2ba\r\nI (25) boot: ESP-IDF 0e6b480f 2nd stage bootloader\r\nI (26) boot: compile time Nov 24 2026 13:03:57\r\nI (28) boot: chip revision: v0.0\r\nI (28) boot.esp32s31: SPI Speed      : 80MHz\r\nI (30) boot.esp32s31: SPI Mode       : DIO\r\nI (34) boot.esp32s31: SPI Flash Size : 16MB\r\nI (38) boot: Partition Table:\r\nI (40) boot: ## Label            Usage          Type ST Offset   Length\r\nI (47) boot:  0 nvs              WiFi data        01 02 00009000 00006000\r\nI (53) boot:  1 phy_init         RF data          01 01 0000f000 00001000\r\nI (60) boot:  2 kv_messages      Unknown data     01 83 00110000 000f0000\r\nI (66) boot:  3 factory          factory app      00 00 00200000 00200000\r\nI (74) esp_image: segment 0: paddr=00200020 vaddr=400e0020 size=40624h (263716) map\r\nI (125) esp_image: segment 1: paddr=0024064c vaddr=2e000000 size=00024h (    36) load\r\nI (127) esp_image: segment 2: paddr=00240678 vaddr=2f000000 size=0f9a0h ( 63904) load\r\nI (142) esp_image: segment 3: paddr=00250020 vaddr=40000020 size=d7440h (881728) map\r\nI (286) esp_image: segment 4: paddr=00327468 vaddr=2f00f9a0 size=04b44h ( 19268) load\r\nI (292) esp_image: segment 5: paddr=0032bfb4 vaddr=2f014500 size=0456ch ( 17772) load\r\nI (301) boot: Loaded app from partition at offset 0x200000\r\nI (308) cpu_start: Multicore app\r\nI (317) cpu_start: GPIO 59 and 58 are used as console UART I/O pins\r\nI (317) cpu_start: Pro cpu start user code\r\nI (318) cpu_start: cpu freq: 320000000 Hz\r\nI (319) app_init: Application information:\r\nI (323) app_init: Project name:     kid_voices_wifi_connectivity\r\nI (329) app_init: App version:      1.0.0\r\nI (333) app_init: Compile time:     Nov 24 2026 13:01:09\r\nI (338) app_init: ELF file SHA256:  73023636c...\r\nI (342) app_init: ESP-IDF:          0e6b480f\r\nI (346) efuse_init: Min chip rev:     v0.0\r\nI (350) efuse_init: Max chip rev:     v0.99 \r\nI (354) efuse_init: Chip rev:         v0.0\r\nI (358) heap_init: Initializing. RAM available for dynamic allocation:\r\nI (364) heap_init: At 2F020EA0 len 0005A110 (360 KiB): RAM\r\nI (369) heap_init: At 2F07AFB0 len 000041C0 (16 KiB): RAM\r\nI (374) heap_init: At 2E000024 len 00007FC4 (31 KiB): RTCRAM\r\nI (380) spi_flash: detected chip: generic\r\nI (383) spi_flash: flash io: dio\r\nI (387) sleep_gpio: Configure to isolate all GPIO pins in sleep state\r\nI (393) sleep_gpio: Enable automatic switching of GPIO sleep configuration\r\nI (400) main_task: Started on CPU0\r\nI (430) main_task: Calling app_main()\r\nW (430) kid_voices: KID VOICES - WIFI CONNECTIVITY V1\r\nI (1980) adc_button: ADC1 has been initialized\r\nI (1980) adc_button: calibration scheme version is Line Fitting\r\nW (1980) eFuse: ADC calibration eFuse version does not match, use default calibration\r\nI (1990) adc_button: Calibration Success\r\nI (1990) button: IoT Button Version: 4.2.3\r\nI (2010) kv_audio: REF_WAV samples=31942 duration_ms=1996 peak=16384 RMS=1762.65 RMS_dBFS=-25.39 AC_RMS=1762.65 DC=0.001 PGA_dB=n/a digital_gain=1.0000 gain_dB=0.00 normalization_factor=1.0000 saturated=0\r\nI (2010) kv_audio: Embedded voice PCM16 mono16k: frames=31942 peak=16384 (WAV header skipped)\r\nW (2020) i2s_common: the rx channel on I2S0 is switched from master to slave for full-duplex mode\r\nI (2050) ES8389: Work in Slave mode\r\nI (2060) ES8389: Set internal reference signal\r\nI (2060) I2S_IF: TDM: TX, data_bit: 16, slot_bit: 16, ws_width: 32, total_slot: 4, slot_mask: 0xf\r\nI (2060) I2S_IF: TDM: TX, sample_rate_hz: 16000, mclk_multiple: 256, clk_src: 18\r\nI (2070) I2S_IF: TDM: RX, data_bit: 16, slot_bit: 16, ws_width: 32, total_slot: 4, slot_mask: 0xf\r\nI (2080) I2S_IF: TDM: RX, sample_rate_hz: 16000, mclk_multiple: 256, clk_src: 18\r\nI (2100) Adev_Codec: Open codec device OK\r\nI (2100) kv_audio: ACTUAL_I2S=TX TDM_PHILIPS_LONG fs=16000 slots=4 data/slot=16/16 WSwidth=32 BCLK=1024000 MCLK_pin=NC\r\nI (2100) kv_audio: ACTUAL_I2S=RX TDM_PHILIPS_LONG fs=16000 slots=4 data/slot=16/16 WSwidth=32 BCLK=1024000 MCLK_pin=NC\r\nI (2120) kv_audio: ES8389 reg=02 read=40 mask=c0 expected=40\r\nI (2120) kv_audio: ES8389 reg=05 read=45 mask=ff expected=45\r\nI (2130) kv_audio: ES8389 reg=06 read=24 mask=ff expected=24\r\nI (2130) kv_audio: ES8389 reg=20 read=60 mask=ff expected=60\r\nI (2140) kv_audio: ES8389 reg=23 read=80 mask=f7 expected=80\r\nI (2140) kv_audio: ES8389 reg=24 read=6a mask=ff expected=6a\r\nI (2150) kv_audio: ES8389 reg=25 read=0a mask=ff expected=0a\r\nI (2150) kv_audio: ES8389 reg=26 read=bf mask=ff expected=bf\r\nI (2160) kv_audio: ES8389 reg=27 read=bf mask=ff expected=bf\r\nI (2160) kv_audio: ES8389 reg=28 read=bf mask=ff expected=bf\r\nI (2170) kv_audio: ES8389 reg=2a read=00 mask=f0 expected=00\r\nI (2170) kv_audio: ES8389 reg=2b read=00 mask=c0 expected=00\r\nI (2180) kv_audio: ES8389 reg=40 read=63 mask=ff expected=63\r\nI (2190) kv_audio: ES8389 reg=44 read=00 mask=3f expected=00\r\nI (2190) kv_audio: ES8389 reg=45 read=03 mask=ef expected=03\r\nI (2200) kv_audio: ES8389 reg=46 read=9e mask=ff expected=9e\r\nI (2200) kv_audio: ES8389 reg=47 read=9e mask=ff expected=9e\r\nI (2210) kv_audio: ES8389 reg=49 read=0f mask=70 expected=00\r\nI (2210) kv_audio: ES8389 reg=61 read=f9 mask=e0 expected=e0\r\nI (2220) kv_audio: ES8389 reg=69 read=a0 mask=00 expected=00\r\nI (2220) kv_audio: ES8389 reg=f0 read=1a mask=0c expected=08\r\nI (2230) kv_audio: ES8389 reg=f1 read=0d mask=00 expected=00\r\nI (2230) kv_audio: ES8389 reg=f4 read=00 mask=00 expected=00\r\nI (2240) kv_audio: ES8389 reg=64 read=8f mask=bf expected=8f\r\nI (2240) kv_audio: ES8389 reg=72 read=1a mask=7f expected=1a\r\nI (2250) kv_audio: ES8389 reg=73 read=1a mask=7f expected=1a\r\nI (2260) kv_audio: PA pad=1 (supply not measured); right source=normal; SEL2 meaning not overridden\r\nI (2340) kv_audio: RAM before message: internal_free=384936 largest=344064 psram_free=0 need=160000\r\nI (2340) kv_storage: flash physical=16777216 configured=16777216; filesystem label=kv_messages offset=0x110000 size=983040 mounted=1\r\nI (2350) kv_storage: LittleFS total=983040 used=196608 free=786432\r\nI (2540) kv_messages: Recover: OK entries=2 limit=5 initialized=1\r\nI (2540) kv_audio: MESSAGE STORAGE READY: STATE=MESSAGE_READY level=60 manual60..86 RAM=160000 free_internal=212248 can_record=1; SET=record/process/save MODE=latest saved, long=reference\r\nI (2560) k\r\r\nType 'help' to get the list of commands.\r\r\nUse UP/DOWN arrows to navigate through command history.\r\r\nPress TAB when typing command name to auto-complete.\r\r\n\r\r\nYour terminal application does not support escape sequences.\r\n\r\nLine editing and history features are disabled.\r\n\r\nOn Windows, try using Windows Terminal or Putty instead.\r\r\nkid> I (3560) kid_voices: SET hold=record, release=process/save (max5s); MODE short=newest saved, hold1500ms=reference; VOL+/- manual60..86; SET during playback only stops; serial: storage/messages\r\n",
+    "network_ready_boot_log_received": false,
+    "elf_sha256": "73023636c319988ca580f4470bcef700e0d7c8ba3c06153488892fd8404ecb79",
+    "onboard_elf_prefix": "73023636c",
+    "storage": {
+      "physical": 16777216,
+      "configured": 16777216,
+      "label": "kv_messages",
+      "offset": "0x110000",
+      "partition_bytes": 983040,
+      "mounted": 1,
+      "entries": 2,
+      "limit": 5,
+      "total": 983040,
+      "used": 196608,
+      "free": 786432,
+      "initialized": 1,
+      "overflow": 0,
+      "unknown_files": 0
+    },
+    "catalog": "messages\r\nkid> I (6250) kv_messages: MESSAGES entries=2 limit=5 total=983040 used=196608 free=786432 initialized=1 overflow=0 unknown_files=0\r\nI (6250) kv_messages: id=000000000001-0000000000000001 status=VALID bytes=92240 duration_ms=2880\r\nI (6260) kv_messages: id=000000000001-0000000000000002 status=VALID bytes=90640 duration_ms=2830 selected_for_console_play\r\nI (6630) kv_audio: STATE MESSAGE_READY -> MESSAGE_READY\r\nI (6640) kv_audio: Worker stack minimum free=2956 bytes\r\n",
+    "no_credentials_state": "wifi status\r\nkid> I (6980) kv_network: WIFI state=DISCONNECTED configured=0 autoconnect=0 IP=0.0.0.0 RSSI=0 failures=0 device=kv-000000000001 (SSID/password hidden)\r\nI (6990) kv_network: MEM free_internal=195820 minimum=194796 largest=159744 task_stack_free=5684\r\nserver status\r\nkid> I (7010) kv_network: SERVER configured=0 available=0 registered=0 HTTP=0 rc=0x0 interval=30s failures=0 (token hidden)\r\nI (7010) kv_network: MEM free_internal=195800 minimum=194796 largest=159744 task_stack_free=5636\r\n",
+    "observation_seconds": 30,
+    "unexpected_resets": 0,
+    "audio_initialization": "PASS",
+    "i2s_config_tx_rx": "PASS",
+    "physical_audio_test": "PENDING_USER",
+    "network_control_plane": "PASS",
+    "radio_started": false,
+    "credentials_configured": false,
+    "port_closed": true
+  },
+  "board_boot_evidence": "C:\\Kid_Voices\\validation_logs\\wifi_board_20261124_133036",
+  "server_lan_url": "http://192.168.1.20:8000",
+  "server_health": {
+    "ok": true,
+    "service": "kid-voices",
+    "protocol": 1
+  },
+  "provisioning": {
+    "status": "PASS",
+    "server_url": "http://192.168.1.20:8000",
+    "secret_entry": "LOCAL_HIDDEN",
+    "wifi_credentials_reentered": false,
+    "password_logged": false,
+    "token_logged": false,
+    "audio_uploaded": false,
+    "device_id": "kv-000000000001",
+    "ip": "192.168.1.20",
+    "rssi": -31,
+    "dhcp": true,
+    "http_register": true,
+    "heartbeat": true,
+    "server_devices": [
+      {
+        "device_id": "kv-000000000001",
+        "registered_at": 1795546069.902645,
+        "last_seen": 1795546100.2366738,
+        "firmware": "wifi-connectivity-v1",
+        "uptime_s": 1063,
+        "heartbeat_s": 30,
+        "registrations": 1,
+        "heartbeats": 1,
+        "connected": true
+      }
+    ],
+    "COM6_closed": true,
+    "completed_local": "2026-11-24T13:48:25.090818"
+  },
+  "live_network_validation": {
+    "status": "PASS",
+    "physical_ap_outage": "PENDING_USER",
+    "physical_recording": "PENDING_USER",
+    "physical_audibility": "PENDING_USER",
+    "audio_uploaded": false,
+    "initial_memory": [
+      "MEM free_internal=141584 minimum=131272 largest=104448 task_stack_free=4692",
+      "MEM free_internal=141572 minimum=131272 largest=104448 task_stack_free=4692"
+    ],
+    "stored_playback_crc_i2s": "PASS",
+    "http_overlapped_playback": true,
+    "playback_with_server_down": "PASS",
+    "server_stop_restart_recovery": "PASS",
+    "manual_wifi_disconnect_reconnect": "PASS",
+    "final_memory": [
+      "MEM free_internal=140620 minimum=131272 largest=104448 task_stack_free=4692",
+      "MEM free_internal=140588 minimum=131272 largest=104448 task_stack_free=4692"
+    ],
+    "concurrency": "WIFI_HTTP_STORED_PLAYBACK_PASS_RECORDING_PENDING",
+    "unexpected_resets": 0,
+    "COM6_closed": true,
+    "finished_local": "2026-11-24T13:53:47.585798"
+  },
+  "physical_recording_validation": {
+    "status": "PASS",
+    "audio_uploaded": false,
+    "physical_audibility": "PASS_USER_CONFIRMED",
+    "initial_entries": 2,
+    "recording": "REC_DONE rc=0x0 samples=54560 bytes=109120 duration_ms=3410 peak=2178 RMS=117.59 RMS_dBFS=-48.90 saturated=0/54560 wall_ms=3418 reason=SET_release",
+    "saved": "SAVED id=000000000001-0000000000000003 samples=54560 duration_ms=3410 file_bytes=109200 CRC=OK committed=1",
+    "new_id": "000000000001-0000000000000003",
+    "record_http_overlap": true,
+    "play_http_overlap": true,
+    "final_entries": 3,
+    "rx_overflows": 0,
+    "playback_i2s": "PASS",
+    "memory": [
+      "MEM free_internal=140872 minimum=131272 largest=104448 task_stack_free=4692",
+      "MEM free_internal=140864 minimum=131272 largest=104448 task_stack_free=4692"
+    ],
+    "COM6_closed": true,
+    "finished_local": "2026-11-24T13:55:19.526011"
+  },
+  "reboot_persistence_validation": {
+    "status": "PASS",
+    "reset_type": "Normal esptool HardReset; not power removal",
+    "audio_uploaded": false,
+    "configured_flash_bytes": 16777216,
+    "factory_offset": 2097152,
+    "catalog_entries": 3,
+    "valid_ids": [
+      "000000000001-0000000000000001",
+      "000000000001-0000000000000002",
+      "000000000001-0000000000000003"
+    ],
+    "elf_sha256": "73023636c319988ca580f4470bcef700e0d7c8ba3c06153488892fd8404ecb79",
+    "automatic_wifi_reconnect": true,
+    "registration": true,
+    "heartbeat": true,
+    "can_record": true,
+    "memory": [
+      "MEM free_internal=141816 minimum=134172 largest=106496 task_stack_free=4692",
+      "MEM free_internal=141792 minimum=134172 largest=106496 task_stack_free=4692"
+    ],
+    "unexpected_resets": 0,
+    "COM6_closed": true,
+    "finished_local": "2026-11-24T13:56:54.617100"
+  },
+  "user_physical_confirmation": {
+    "audibility": "PASS_USER_CONFIRMED",
+    "user_answer": "S\u00ed, voz clara y volumen adecuado",
+    "context": "Grabaci\u00f3n breve y reproducci\u00f3n con HTTP/Wi-Fi activo",
+    "recording_id": "000000000001-0000000000000003",
+    "confirmed_local": "2026-11-24T13:56:25.7405128-05:00"
+  },
+  "physical_ap_outage": {
+    "test": "Real AP/hotspot interruption",
+    "status": "PENDING_USER_REQUEST",
+    "user_answer": "Dejar esa prueba f\u00edsica pendiente",
+    "recorded_local": "2026-11-24T14:00:03.2239427-05:00"
+  },
+  "server_health_current": {
+    "status": "PASS",
+    "url": "http://192.168.1.20:8000"
+  },
+  "final_source_and_evidence_audit": {
+    "status": "PASS",
+    "wifi_source_files_unchanged": 45,
+    "protected_sources": [
+      "main/CMakeLists.txt",
+      "main/hello_world_main.c",
+      "main/idf_component.yml",
+      "main/kv_audio.c",
+      "main/kv_audio.h",
+      "main/kv_audio_pcm.c",
+      "main/kv_audio_pcm.h",
+      "main/kv_buttons.c",
+      "main/kv_buttons.h",
+      "main/kv_console.c",
+      "main/kv_console.h",
+      "main/kv_device_config.c",
+      "main/kv_device_config.h",
+      "main/kv_fs.h",
+      "main/kv_fs_posix.c",
+      "main/kv_http_client.c",
+      "main/kv_http_client.h",
+      "main/kv_message_manager.c",
+      "main/kv_message_manager.h",
+      "main/kv_message_service.c",
+      "main/kv_message_service.h",
+      "main/kv_network.c",
+      "main/kv_network.h",
+      "main/kv_network_console.c",
+      "main/kv_network_console.h",
+      "main/kv_net_policy.c",
+      "main/kv_net_policy.h",
+      "main/kv_net_protocol.c",
+      "main/kv_net_protocol.h",
+      "main/kv_record_buffer.c",
+      "main/kv_record_buffer.h",
+      "main/kv_storage.c",
+      "main/kv_storage.h",
+      "main/kv_storage_commands.c",
+      "main/kv_storage_commands.h",
+      "main/kv_voice_process.c",
+      "main/kv_voice_process.h",
+      "main/kv_voice_state.c",
+      "main/kv_voice_state.h",
+      "main/kv_wav.c",
+      "main/kv_wav.h",
+      "main/kv_wifi.c",
+      "main/kv_wifi.h",
+      "main/assets/README.md",
+      "main/assets/voice_sample.wav"
+    ],
+    "dependency_lock_unchanged": true,
+    "server_python_unchanged": true,
+    "sdkconfig_changes": {
+      "CONFIG_ESPTOOLPY_FLASHSIZE_16MB": [
+        null,
+        "y"
+      ],
+      "CONFIG_MMU_PAGE_SIZE": [
+        "0x8000",
+        "0x10000"
+      ],
+      "CONFIG_ESPTOOLPY_FLASHSIZE_2MB": [
+        "y",
+        null
+      ],
+      "CONFIG_MMU_PAGE_SIZE_64KB": [
+        null,
+        "y"
+      ],
+      "CONFIG_ESPTOOLPY_FLASHSIZE": [
+        "\"2MB\"",
+        "\"16MB\""
+      ],
+      "CONFIG_MMU_PAGE_MODE": [
+        "\"32KB\"",
+        "\"64KB\""
+      ],
+      "CONFIG_MMU_PAGE_SIZE_32KB": [
+        "y",
+        null
+      ]
+    },
+    "backup_individual_and_physical_hashes": "PASS",
+    "build_image_and_flash_arguments": "PASS",
+    "COM6_available_and_closed": true,
+    "audio_uploaded": false,
+    "final_catalog_entries": 3,
+    "server_health_at_final_check": {
+      "status": "PASS",
+      "url": "http://192.168.1.20:8000"
+    },
+    "physical_ap_outage": "PENDING_USER_REQUEST",
+    "finished_local": "2026-11-24T14:08:40.502781"
+  },
+  "final_lan_connection_validation": {
+    "status": "PASS",
+    "audio_uploaded": false,
+    "wifi": "WIFI state=CONNECTED configured=1 autoconnect=1 IP=192.168.1.20 RSSI=-38 failures=0 device=kv-000000000001 (SSID/password hidden)",
+    "server": "SERVER configured=1 available=1 registered=1 HTTP=200 rc=0x0 interval=30s failures=0 (token hidden)",
+    "catalog": "MESSAGES entries=3 limit=5 total=983040 used=307200 free=675840 initialized=1 overflow=0 unknown_files=0",
+    "memory": "MEM free_internal=141332 minimum=130340 largest=106496 task_stack_free=4692",
+    "all_three_ids_valid": true,
+    "health_200": true,
+    "heartbeat_200": true,
+    "COM6_closed": true,
+    "finished_local": "2026-11-24T14:07:52.706825"
+  }
+}

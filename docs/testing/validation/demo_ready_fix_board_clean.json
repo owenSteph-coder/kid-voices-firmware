@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "demo_marker": true,
+  "catalog": "0/5",
+  "device_queues_empty": true,
+  "voice_config_preserved": true,
+  "wifi": "WIFI state=CONNECTED configured=1 autoconnect=1 IP=192.168.1.20 RSSI=-35 failures=0 device=kv-000000000001 (SSID/password hidden)",
+  "audio_init": "PASS",
+  "codec_tdm_volume_unchanged": true,
+  "storage": "MESSAGES entries=0 limit=5 total=983040 used=8192 free=974848 initialized=1 overflow=0 unknown_files=0",
+  "voice": "VOICE configured=1 enabled_test=0 outbox=0 ready=1 clock_valid=1 TLS=required device=kv-000000000001; credentials hidden",
+  "COM6_closed": true,
+  "checked": "2026-11-24T22:08:16.916882+00:00"
+}

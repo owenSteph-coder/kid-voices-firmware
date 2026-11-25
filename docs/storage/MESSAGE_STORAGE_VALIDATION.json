@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "project": "C:\\Kid_Voices\\firmware",
+  "target": "esp32s31",
+  "idf": "6.2.0",
+  "binary": "C:\\Kid_Voices\\firmware\\build\\kid_voices_message_storage.bin",
+  "binary_bytes": 502560,
+  "binary_sha256": "f8da2e6b9146e4aa14e6ecd8619d201e632d0eee253808952d7c4244fcd246e4",
+  "elf_sha256": "b68d12234d7885dce66883bd38a5baf8cac40b118b7ea696820bfed99fbb99da",
+  "protected_files_unchanged": [
+    "kv_buttons.c",
+    "kv_buttons.h",
+    "kv_record_buffer.c",
+    "kv_record_buffer.h",
+    "kv_voice_state.c",
+    "kv_voice_state.h",
+    "kv_voice_process.c",
+    "kv_voice_process.h",
+    "assets/voice_sample.wav"
+  ],
+  "audio_functions_unchanged": [
+    "initialize",
+    "verify_state",
+    "record_message",
+    "process_message",
+    "playback",
+    "read_exact",
+    "write_exact",
+    "drain_silence",
+    "dac_mute"
+  ],
+  "previous_dependency_versions_unchanged": true,
+  "sdkconfig_changes": {
+    "CONFIG_LITTLEFS_CACHE_SIZE": [
+      null,
+      "512"
+    ],
+    "CONFIG_LITTLEFS_WRITE_SIZE": [
+      null,
+      "128"
+    ],
+    "CONFIG_LITTLEFS_READ_SIZE": [
+      null,
+      "128"
+    ],
+    "CONFIG_PARTITION_TABLE_FILENAME": [
+      "\"partitions_singleapp.csv\"",
+      "\"partitions_storage.csv\""
+    ],
+    "CONFIG_LITTLEFS_LOOKAHEAD_SIZE": [
+      null,
+      "128"
+    ],
+    "CONFIG_PARTITION_TABLE_SINGLE_APP": [
+      "y",
+      null
+    ],
+    "CONFIG_LITTLEFS_MAX_PARTITIONS": [
+      null,
+      "3"
+    ],
+    "CONFIG_LITTLEFS_MALLOC_STRATEGY_DEFAULT": [
+      null,
+      "y"
+    ],
+    "CONFIG_LITTLEFS_PAGE_SIZE": [
+      null,
+      "256"
+    ],
+    "CONFIG_PARTITION_TABLE_CUSTOM": [
+      null,
+      "y"
+    ],
+    "CONFIG_LITTLEFS_OBJ_NAME_LEN": [
+      null,
+      "64"
+    ],
+    "CONFIG_LITTLEFS_USE_MTIME": [
+      null,
+      "y"
+    ],
+    "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME": [
+      "\"partitions.csv\"",
+      "\"partitions_storage.csv\""
+    ],
+    "CONFIG_LITTLEFS_MTIME_USE_SECONDS": [
+      null,
+      "y"
+    ],
+    "CONFIG_LITTLEFS_BLOCK_CYCLES": [
+      null,
+      "512"
+    ],
+    "CONFIG_LITTLEFS_ASSERTS": [
+      null,
+      "y"
+    ]
+  },
+  "old_partition_entries_identical": true,
+  "filesystem_in_flash_args": false,
+  "wav_python_wave_and_zlib": "PASS",
+  "main_modified": [
+    "main/CMakeLists.txt",
+    "main/hello_world_main.c",
+    "main/idf_component.yml",
+    "main/kv_audio.c",
+    "main/kv_audio.h",
+    "main/kv_audio_pcm.c"
+  ],
+  "main_added": [
+    "main/kv_console.c",
+    "main/kv_console.h",
+    "main/kv_fs.h",
+    "main/kv_fs_posix.c",
+    "main/kv_message_manager.c",
+    "main/kv_message_manager.h",
+    "main/kv_message_service.c",
+    "main/kv_message_service.h",
+    "main/kv_storage.c",
+    "main/kv_storage.h",
+    "main/kv_storage_commands.c",
+    "main/kv_storage_commands.h",
+    "main/kv_wav.c",
+    "main/kv_wav.h"
+  ],
+  "flash_executed": false,
+  "physical_storage_validation": "PENDING"
+}

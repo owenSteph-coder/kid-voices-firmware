@@ -1,0 +1,33 @@
+{
+    "status":  "READY_FOR_DEMO_FLASHED_EMPTY",
+    "firmware":  "KID VOICES - OPENWA MVP",
+    "idf":  "6.2",
+    "target":  "esp32s31",
+    "binary":  "C:\\Kid_Voices\\firmware\\build\\kid_voices_openwa_mvp.bin",
+    "binary_bytes":  1277248,
+    "binary_sha256":  "674de5d5373054246938d5ef14279d49bbea2ed1c78064c870ba3a32972686d2",
+    "factory_offset":  2097152,
+    "factory_bytes":  2097152,
+    "factory_free_bytes":  819904,
+    "audio_hardware_dsp_functions_unchanged":  [
+                                                   "initialize",
+                                                   "verify_state",
+                                                   "dac_mute",
+                                                   "playback",
+                                                   "record_message",
+                                                   "process_message",
+                                                   "write_exact",
+                                                   "read_exact",
+                                                   "drain_silence",
+                                                   "rx_overflow",
+                                                   "kv_audio_storage_command"
+                                               ],
+    "gains_buttons_tdm_dsp_dependencies_and_partitions_unchanged":  true,
+    "sdkconfig_unchanged":  true,
+    "new_recordings_handoff_nvs_bytes":  164,
+    "new_recordings_handoff_limit":  5,
+    "host_controls_and_protocol":  "PASS",
+    "physical_new_set_send_and_mode_incoming":  "Updated fix: boot/reset/empty-inbox PASS; physical demonstration ready",
+    "flash_executed":  true,
+    "initial_catalog":  "0/5"
+}

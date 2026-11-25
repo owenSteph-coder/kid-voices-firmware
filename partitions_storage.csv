@@ -1,0 +1,7 @@
+# 16MiB physical flash. Preserve NVS/PHY/LittleFS and old app bytes at 0x10000.
+# Authorized migration: factory relocated to verified-empty 0x200000..0x400000.
+# Name, Type, SubType, Offset, Size, Flags
+nvs, data, nvs, 0x9000, 0x6000,
+phy_init, data, phy, 0xf000, 0x1000,
+kv_messages, data, littlefs, 0x110000, 0xf0000,
+factory, app, factory, 0x200000, 0x200000,

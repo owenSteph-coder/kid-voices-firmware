@@ -1,0 +1,60 @@
+{
+  "status": "PASS_END_TO_END_PHYSICALLY_CONFIRMED",
+  "firmware": "KID VOICES - OPENWA MVP",
+  "compiled_binary": "C:\\Kid_Voices\\firmware\\build\\kid_voices_openwa_mvp.bin",
+  "binary_bytes": 1274144,
+  "binary_sha256": "e7f2ffb82b21cab5fe1b781a3a0ee80b687205646fa12fd442432bcad4fec5ea",
+  "factory_free_bytes": 823008,
+  "only_app_flashed_at": "0x200000",
+  "erase_end_exclusive": "0x338000",
+  "table_nvs_phy_bootloader_littlefs_unchanged_during_flash": true,
+  "previous_three_messages_still_valid": true,
+  "backup": "C:\\Kid_Voices\\backups\\voice_messaging_before_openwa_v1",
+  "backup_manifest_sha256": "a03621fcf54afe440c2d4f85ef393c78fdad0d719f8ff55984b4b6728dec9e46",
+  "wifi_ip": "192.168.1.20",
+  "private_https": "https://192.168.1.20:8443",
+  "openwa": "http://127.0.0.1:8080",
+  "one_authorized_contact": true,
+  "contact_corrected_locally": true,
+  "groups_ignored": true,
+  "old_messages_sent": false,
+  "set_record_and_auto_send": "PASS",
+  "outgoing": {
+    "local_id": "000000000001-0000000000000004",
+    "sha256": "58749ebb3ce67f8be9b3cb7e5b5b43810b57ca817fd9cf6c44205aec81246394",
+    "samples": 52960,
+    "bytes": 105964,
+    "state": "SENT"
+  },
+  "family_received_and_heard": "CONFIRMED_BY_USER",
+  "incoming": {
+    "sha256": "cd058829b6e2fa93007f3c00f84fb4a225fd1f206bc77636fd24724689bd0ac1",
+    "samples": 45336,
+    "bytes": 90716,
+    "duration_ms": 2833.5,
+    "stored_local": "000000000001-0000000000000005",
+    "acknowledged": true
+  },
+  "mode_playback": "PASS I2S rc=0",
+  "speaker_quality_and_volume": "CONFIRMED_BY_USER",
+  "fixed_runtime_issues": [
+    "FastAPI launcher single-listener detection",
+    "Wrong test contact corrected by user",
+    "Strict PN/LID binding for incoming contact"
+  ],
+  "affected_tests": "Two error-diagnostic tests and13 PN/LID/filter tests PASS; no complete rebuild needed",
+  "active_services_left_running": true,
+  "serial_COM6_released": true,
+  "observed_resets_or_panics": 0,
+  "final_messages": 5,
+  "message_limit": 5,
+  "free_littlefs_bytes": 475136,
+  "automatic_deletion": false,
+  "measured_last_internal_memory": {
+    "free_bytes": 122800,
+    "minimum_bytes": 82576,
+    "largest_block_bytes": 57344,
+    "messaging_stack_free_bytes": 2088
+  },
+  "checked_local": "2026-11-24T16:36:06.248705-05:00"
+}

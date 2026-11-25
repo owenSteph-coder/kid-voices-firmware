@@ -1,0 +1,13 @@
+import { mkdirSync, existsSync, writeFileSync, readFileSync } from 'node:fs';
+import { randomBytes } from 'node:crypto';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const folder=path.join(root,'private');
+mkdirSync(folder,{recursive:true});
+const secrets=path.join(folder,'secrets.json');
+if (!existsSync(secrets)) writeFileSync(secrets,JSON.stringify({apiKey:randomBytes(32).toString('hex')})+'\n',{flag:'wx'});
+const key=path.join(folder,'session.key');
+if (!existsSync(key)) writeFileSync(key,randomBytes(32).toString('base64')+'\n',{flag:'wx'});
+if (!/^[0-9a-f]{64}$/.test(JSON.parse(readFileSync(secrets,'utf8')).apiKey)) throw new Error('Invalid private configuration');
+console.log('Private API key and persistent session prepared; no secrets printed.');

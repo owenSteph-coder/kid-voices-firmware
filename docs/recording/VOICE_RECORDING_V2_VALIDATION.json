@@ -1,0 +1,63 @@
+{
+  "firmware_id": "KID VOICES - VOICE RECORDING V2",
+  "project": "C:\\Kid_Voices\\firmware",
+  "target": "esp32s31",
+  "idf_path": "C:\\Espressif\\esp-idf-s31",
+  "idf_version": "6.2.0",
+  "project_name": "kid_voices_voice_recording_v2",
+  "version": "2.0.0",
+  "build_result": "PASS",
+  "build_log": "build/log/idf_py_stdout_output_38256",
+  "bin": "build/kid_voices_voice_recording_v2.bin",
+  "bin_bytes": 390368,
+  "bin_sha256": "b8e28622374e3be0b534ebc959d29a86684324068e15d217ed65573513d43898",
+  "elf_sha256": "950f7acf8d3f9131935d0398a3290b39b5ff676ac114b0eb5b30b67f824ac4cf",
+  "esptool_image_info": "ESP32-S31, checksum and validation hash valid",
+  "voice_recording_v1_backup": {
+    "path": "C:\\Kid_Voices\\backups\\voice_recording_working_v1",
+    "verified": "PASS",
+    "files": 12732,
+    "bytes_in_manifest": 484671002,
+    "manifest_sha256": "cd047e2c249a43552ca8fe0f03bc0160e79bb03f2a4fa546df87991b46133eac",
+    "user_physical_validation": "Capture, buttons and own-voice playback work; voice volume too low"
+  },
+  "audio_working_v1_untouched": true,
+  "native_tests": {
+    "result": "PASS",
+    "options": "-std=c11 -Wall -Wextra -Werror -pedantic",
+    "previous_wav_and_voice_states_suites": "PASS",
+    "processing_suite": "PASS: low/high/sustained signals, silence, noise, clipping, DC, gain, arithmetic, duration, replay, full PCM16 alphabet and 30 full-length random messages",
+    "reference_wav": {"peak": 16384, "rms": 1762.65, "rms_dbfs": -25.39},
+    "synthetic_low_voice": {"raw_rms": 400.02, "processed_rms": 2896.31, "gain": 7.240, "processed_peak": 5792},
+    "synthetic_stationary_noise": {"raw_rms": 231.44, "processed_rms": 462.84, "gain": 2.0}
+  },
+  "processing_limits": {
+    "peak": 16384,
+    "target_activity_rms": 4096,
+    "absolute_max_gain": 16,
+    "stationary_max_gain": 2,
+    "global_ac_silence_rms": 64,
+    "analog_gain_db_unchanged": 24.5,
+    "single_in_place_pass_per_recording": true,
+    "second_playback_attenuation_removed": true
+  },
+  "memory": {
+    "recording_buffer_bytes_unchanged": 160000,
+    "dsp_levels_stack_bytes": 1000,
+    "additional_static_bytes_vs_v1": 200,
+    "diram_static_bytes": 67744,
+    "linker_remaining_bytes_before_dynamic_allocation": 436000,
+    "new_message_allocation": false
+  },
+  "unchanged_hashes_vs_v1": [
+    "sdkconfig", "dependencies.lock", "main/idf_component.yml",
+    "main/kv_buttons.c", "main/kv_buttons.h", "main/kv_voice_state.c",
+    "main/kv_voice_state.h", "main/kv_record_buffer.c", "main/kv_record_buffer.h",
+    "main/kv_audio_pcm.c", "main/kv_audio_pcm.h", "main/assets/voice_sample.wav",
+    "managed_components/espressif__esp_codec_dev/device/es8389/es8389.c"
+  ],
+  "playback_write_exact_and_drain_functions_unchanged": true,
+  "flash_executed": false,
+  "v2_physically_validated": false,
+  "real_user_raw_recording_stats_received": false
+}
